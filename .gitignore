@@ -1,0 +1,34 @@
+# ============================================================
+# Archivos y carpetas que NO se versionan en el repositorio
+# ============================================================
+
+# ---- Datos y artefactos pesados ----
+data/
+modelos/
+resultados/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# ---- Entorno ----
+.env
+.DS_Store
+
+# ---- Presentación (no forma parte del repositorio de código) ----
+presentacion/
+*.pptx
+*.pdf
+_*.png
+
+# Documentos de defensa / presentación
+docs/GUION.md
+docs/GUION_PRESENTACION.md
+docs/PREGUNTAS.md
+docs/CONCEPTOS_DEFENSA.md
+docs/PROMPT_AGENTE.md
+docs/RESUMEN.md

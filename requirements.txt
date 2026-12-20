@@ -1,0 +1,19 @@
+# ============================================================
+# Dependencias del proyecto.
+#
+# IMPORTANTE: instalar primero PyTorch con soporte CUDA (ver README.md):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+#
+# Después:
+#   pip install -r requirements.txt
+# ============================================================
+
+numpy
+pillow
+matplotlib
+scikit-learn
+tqdm
+datasets
+
+# --- Opcional para la descarga alternativa vía Kaggle ---
+# kaggle
